@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PenguinMod Loader</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main class="page">
+    <section class="loader-column">
+      <div id="project-box" class="project-box" aria-label="Scratch project player">
+        <iframe id="player" title="Scratch project" allow="fullscreen" allowfullscreen></iframe>
+        <span id="project-placeholder"></span>
+      </div>
+
+      <form id="project-form">
+        <label class="visually-hidden" for="project-input">PenguinMod project link</label>
+        <input id="project-input" name="project" type="text" placeholder="(scratch project link)" required>
+      </form>
+
+      <p id="status" class="status" role="status" aria-live="polite"></p>
+
+      <section class="featured" aria-labelledby="featured-heading">
+        <h2 id="featured-heading">Featured projects</h2>
+        <a id="featured-link" href="/featured" target="_blank" rel="noopener noreferrer">
+          <span id="featured-name">Link</span>
+          <span aria-hidden="true">→</span>
+        </a>
+        <div id="featured-grid" class="featured-grid"></div>
+      </section>
+    </section>
+  </main>
+</body>
+</html>
